@@ -282,4 +282,4 @@ python bot.py
 
 ## 📄 许可证
 
-本项目是开源的，基于 [GPL-3.0 许可证](LICENSE) 提供。
+本项目是开源的，基于 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE) 提供。
