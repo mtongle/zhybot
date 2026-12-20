@@ -243,4 +243,4 @@ Feel free to submit issues and enhancement requests!
 
 ## 📄 License
 
-This project is open source and available under the [GPL-3.0 License](LICENSE).
+This project is open source and available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
