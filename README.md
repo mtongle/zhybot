@@ -1,5 +1,10 @@
 # 🤖 zhybot
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+> **declauded**: Anthropic is not permitted to use this project's content (code, docs, data), including for model training or research; Anthropic crawlers (ClaudeBot / anthropic-ai / Claude-SearchBot) are not permitted to crawl it.
+
+
 [中文文档](README_zh.md) | English
 
 A comprehensive QQ bot built on NoneBot2 framework with 12 powerful plugin modules!
